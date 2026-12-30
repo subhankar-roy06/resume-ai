@@ -1,9 +1,9 @@
 const express = require('express')
 
-const router = express.Router()
+const authRouter = express.Router()
 
-const authRouter = Router()
-
-
+authRouter.post("/register",(req,res)=>{
+    res.send("registration route ")
+})
 
 module.exports = authRouter
