@@ -6,4 +6,6 @@ authRouter.post("/register",(req,res)=>{
     res.send("registration route ")
 })
 
+
+
 module.exports = authRouter
