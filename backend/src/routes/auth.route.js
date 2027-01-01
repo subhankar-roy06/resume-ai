@@ -1,10 +1,8 @@
 const express = require('express')
-
+const authController = require('../controller/auth.controller')
 const authRouter = express.Router()
 
-authRouter.post("/register",(req,res)=>{
-    res.send("registration route ")
-})
+authRouter.post("/register",authController.RegisterUserController)
 
 
 

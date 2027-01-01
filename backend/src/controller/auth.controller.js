@@ -30,15 +30,10 @@ async function RegisterUserController(req,res) {
 
 async function loginUserController(req,res){
     const {email,password} = req.body
-    if(!email||!password){
-        return res.status(401).json({
-            message:"please provide the email and password"
-        })
+    if(!token){
+        
     }
-    const isExists = userModel.findOne({
-        email:email
-    })
-    if(!)
+
 }
 module.exports = {
     RegisterUserController
